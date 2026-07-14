@@ -72,4 +72,4 @@ Este projeto foi desenvolvido para praticar conceitos de APIs REST, Flask e auto
 
 ## Autor
 
-Seu nome
+Mikael Márcio Macêdo Silva 
